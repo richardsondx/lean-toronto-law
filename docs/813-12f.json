@@ -1,0 +1,10 @@
+{
+  "id":"tor-813-12f",
+  "source":"https://www.toronto.ca/legdocs/municode/1184_813.pdf#page=16",
+  "sha256":"44a50d169bf9d80dcc8f809e7383e8f6c31f4e5fd590b696c512df99aac95ae1",
+  "edition":"2026-09-01",
+  "locator":"Toronto Municipal Code, Chapter 813, Article III, § 813-12 F, printed page 813-16",
+  "inputs":"prior means any of A through E applies. stems contains all valid diameter measurements in whole millimetres. Do not round fractional measurements.",
+  "reading":"Only if none of A through E applies, at least one stem must measure at least 30 cm for clause F to apply.",
+  "limitations":"Clause F alone. No decision on permits, exceptions, other clauses, measurement methods or stump substitutes. English only. No independent legal review."
+}
