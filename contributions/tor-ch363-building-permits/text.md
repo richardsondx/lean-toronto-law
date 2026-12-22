@@ -21,8 +21,8 @@ The current Article 3 spans PDF pages 9–21. The table locates the provisions u
 | § 363-1.1 | 4–6 | Definitions, including Permit and Permit Holder on page 5 |
 | §§ 363-1.2–1.4 | 6–7 | Interpretation, forms and inspector appointments |
 | §§ 363-2.2–2.3 | 7–9 | Zoning Applicable Law Certificate and transition |
-| §§ 363-3.1–3.2 | 9–10 | Permit classes and applications with a certificate |
-| §§ 363-3.3–3.5 | 10–13 | Building and demolition applications, plans and specifications |
+| §§ 363-3.1–3.2 | 9 | Permit classes and applications with a certificate |
+| §§ 363-3.3–3.5 | 10–14 | Building and demolition applications, plans and specifications |
 | §§ 363-3.6–3.8 | 14–15 | Partial, conditional and change-of-use permits |
 | § 363-3.14 | 18 | Readiness notices and submission method |
 | §§ 363-4.1, 4.3 | 21, 22–24 | General fee cross-reference and permit fee provisions |
