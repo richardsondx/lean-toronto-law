@@ -2,7 +2,7 @@
 
 **Text scope** — Permit classes, readiness for inspection, and references to occupancy permits in Chapter 363, Building Construction and Demolition. The index includes adjacent application, interpretation and transition provisions needed to read those rules. PDF page numbers start at 1.
 
-[Registered block](../../docs/claim-catalog.json) `tor-ch363-building-permits` · [Task brief](https://github.com/richardsondx/lean-canadian-law-site/blob/dde0d5541f25ddc19a962064c167583417693203/data/building.json)
+[Registered block](https://github.com/richardsondx/lean-canadian-law/blob/main/docs/claim-catalog.json) `tor-ch363-building-permits` · [Task brief](https://github.com/richardsondx/lean-canadian-law-site/blob/dde0d5541f25ddc19a962064c167583417693203/data/building.json)
 
 ## Source fingerprint
 
@@ -13,6 +13,8 @@ The City Clerk's English consolidation is dated **March 22, 2024** in the page f
 Council adopted the replacement chapter through By-law 1498-2019. By-law 49-2022 introduced the Zoning Applicable Law Certificate process effective March 1, 2022. By-law 240-2024 replaced § 363-3.10 on limiting distance agreements. [By-law 1498-2019](https://www.toronto.ca/legdocs/bylaws/2019/law1498.pdf) · [By-law 49-2022](https://www.toronto.ca/legdocs/bylaws/2022/law0049.pdf) · [By-law 240-2024](https://www.toronto.ca/legdocs/bylaws/2024/law0240.pdf)
 
 ## Provision locations
+
+The current Article 3 spans PDF pages 9–21. The table locates the provisions used in this task.
 
 | Provision | PDF page | Subject |
 | --- | ---: | --- |
