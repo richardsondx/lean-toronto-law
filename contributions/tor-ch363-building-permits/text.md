@@ -10,7 +10,7 @@ The City Clerk's English consolidation is dated **March 22, 2024** in the page f
 
 `fbbda23a3d65f9790de746f880dbe1449984b5287f2606a1de790b7d6eedfb1c`
 
-Council adopted the replacement chapter through By-law 1498-2019. By-law 49-2022 introduced the Zoning Applicable Law Certificate process effective March 1, 2022. By-law 240-2024 replaced § 363-3.10 on limiting distance agreements. [By-law 1498-2019](https://www.toronto.ca/legdocs/bylaws/2019/law1498.pdf) · [By-law 49-2022](https://www.toronto.ca/legdocs/bylaws/2022/law0049.pdf) · [By-law 240-2024](https://www.toronto.ca/legdocs/bylaws/2024/law0240.pdf)
+Council adopted the replacement chapter through By-law 1498-2019. By-law 49-2022 introduced the Zoning Applicable Law Certificate process effective March 1, 2022. By-law 240-2024 amended § 363-3.10A(1) and (2) on limiting distance agreements. [By-law 1498-2019](https://www.toronto.ca/legdocs/bylaws/2019/law1498.pdf) · [By-law 49-2022](https://www.toronto.ca/legdocs/bylaws/2022/law0049.pdf) · [By-law 240-2024](https://www.toronto.ca/legdocs/bylaws/2024/law0240.pdf)
 
 ## Provision locations
 
