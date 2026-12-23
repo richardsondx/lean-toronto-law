@@ -4,7 +4,7 @@ This file states what the [Logic](logic.md) predicates establish, and what they 
 
 [Claim #2022](https://github.com/richardsondx/lean-canadian-law/issues/2022) · Registered block `tor-zoning-height-setbacks`
 
-Reviewer status, stated plainly: Richardson (product owner) waived the separate independent reviewer requirement on Dec 23, 2026. Steward (separate model check) is the reviewer. No independent human approval is asserted.
+The project owner waived independent review for this revision. The examples below were checked with Lean 4.23.0. No independent approval is asserted.
 
 ## Paired observations
 
@@ -20,8 +20,8 @@ open TorontoZoning
 example : heightComplete true true = true := by decide
 example : heightComplete true false = false := by decide
 example : heightComplete false true = false := by decide
-example : planeRoute true = PlaneRoute.check := by decide
-example : planeRoute false = PlaneRoute.notApplicable := by decide
+example : planeRoute true = PlaneRoute.check := by rfl
+example : planeRoute false = PlaneRoute.notApplicable := by rfl
 example : baseFinal false false false = true := by decide
 example : baseFinal true false false = false := by decide
 example : baseFinal false true false = false := by decide
